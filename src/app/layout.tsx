@@ -115,7 +115,10 @@ export const metadata: Metadata = {
     creator: "@joshuasierra143",
   },
   verification: {
-    google: "xY0WGmsapSKYUump8-pCkrymzfVzMEcYG3ZZyy_CpLw",
+    google: [
+      "zkWrmrcmORqtlhYubC-faP_lncLpfISySdGDPWpxTPY",
+      "xY0WGmsapSKYUump8-pCkrymzfVzMEcYG3ZZyy_CpLw",
+    ],
     other: {
       "msvalidate.01": "295A0738FD6B8CEEEBFCE4D9CBE97FFB",
     },
