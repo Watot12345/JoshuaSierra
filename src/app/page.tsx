@@ -16,9 +16,26 @@ import { BrylContact } from "@/components/sections/bryl-contact";
  * Features a fixed left sidebar on desktop (lg+), sticky navigation on mobile,
  * and a focused reading column delivering an authentic engineering narrative.
  */
+const jsonLdProfilePage = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://joshuasierra.vercel.app/#profilepage",
+  url: "https://joshuasierra.vercel.app",
+  name: "Joshua Sierra — Full-Stack Software Engineer",
+  dateCreated: "2024-01-01T00:00:00+08:00",
+  dateModified: "2026-12-08T00:00:00+08:00",
+  mainEntity: {
+    "@id": "https://joshuasierra.vercel.app/#person",
+  },
+};
+
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdProfilePage) }}
+      />
       <AnimatedBackground />
 
       {/* Navigation (Fixed Left Sidebar on Desktop lg+, Sticky Header & Slide Drawer on Mobile) */}

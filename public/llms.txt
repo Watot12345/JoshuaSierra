@@ -3,7 +3,7 @@
 > Full-Stack Software Engineer & 4th-year BSIT Student based in Manila, Philippines. Specializing in modern web engineering, civic technologies, React, Next.js, React Native, Node.js, and cloud backends.
 
 ## Overview
-Joshua Sierra (also known as Joshua Arncel Sierra, Watot12345) is a Full-Stack Software Engineer with 4+ years of practical software development experience. He creates resilient civic management platforms, real-world community portals, and mobile-ready web applications.
+Joshua Sierra (also known as Joshua Arncel Sierra, Watot12345) is a Full-Stack Software Engineer and 4th-year BSIT student based in Manila, Philippines. He builds production civic management platforms, real-world community portals, and offline-first web & mobile applications.
 
 - **Name**: Joshua Sierra
 - **Legal / Full Name**: Joshua Arncel Sierra
@@ -32,9 +32,9 @@ Joshua Sierra (also known as Joshua Arncel Sierra, Watot12345) is a Full-Stack S
   - Production web application for events and entertainment management.
 
 ## Technical Skills
-- **Frontend**: TypeScript, JavaScript (ES6+), React, Next.js, React Native, Expo, Tailwind CSS, HTML5, CSS3, Vue.js
+- **Frontend & Mobile**: TypeScript, JavaScript (ES6+), React, Next.js, React Native, Expo, Flutter, Dart, Tailwind CSS, HTML5, CSS3, Vue.js
 - **Backend & APIs**: Node.js, Express, PHP, Laravel, Python, Django, RESTful APIs, WebSockets
-- **Databases & DevOps**: PostgreSQL, MySQL, Supabase, Prisma ORM, Docker, AWS, Vercel, Git, GitHub Actions
+- **Databases & DevOps**: PostgreSQL, MySQL, SQLite, Supabase, Firebase, Prisma ORM, Docker, AWS, Vercel, Git, GitHub Actions
 
 ## Education & Qualifications
 - **Degree**: Bachelor of Science in Information Technology (BSIT), Bestlink College of the Philippines (Expected graduation: 2027)

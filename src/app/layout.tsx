@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s | Joshua Sierra",
   },
   description:
-    "Portfolio of Joshua Sierra (Joshua Arncel Sierra), a Full-Stack Software Engineer and BSIT student in Manila, Philippines. Building Civentral, Tenera, SariSari App, and civic platforms.",
+    "Joshua Sierra — Full-Stack Software Engineer in Manila, Philippines. Builder of Civentral, Tenera, SariSari App, and production web & mobile systems.",
   keywords: [
     "Joshua Sierra",
     "Joshua Sierra Developer",
@@ -49,6 +49,7 @@ export const metadata: Metadata = {
     "Next.js Developer Philippines",
     "TypeScript",
     "PHP Developer",
+    "Flutter Developer Philippines",
     "Civentral",
     "SariSari App",
     "SoleVerse",
@@ -92,7 +93,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Joshua Sierra — Full-Stack Software Engineer",
     description:
-      "Portfolio of Joshua Sierra (Joshua Arncel Sierra), a Full-Stack Software Engineer and BSIT student in Manila, Philippines. Building Civentral, Tenera, SariSari App, and civic platforms.",
+      "Joshua Sierra — Full-Stack Software Engineer in Manila, Philippines. Builder of Civentral, Tenera, SariSari App, and production web & mobile systems.",
     url: SITE_URL,
     siteName: "Joshua Sierra",
     images: [
@@ -110,7 +111,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Joshua Sierra — Full-Stack Software Engineer",
     description:
-      "Portfolio of Joshua Sierra (Joshua Arncel Sierra), a Full-Stack Software Engineer and BSIT student in Manila, Philippines. Building Civentral, Tenera, SariSari App, and civic platforms.",
+      "Joshua Sierra — Full-Stack Software Engineer in Manila, Philippines. Builder of Civentral, Tenera, SariSari App, and production web & mobile systems.",
     images: ["/profile.png"],
     creator: "@joshuasierra143",
   },
@@ -259,7 +260,10 @@ const jsonLdPerson = {
     "Python",
     "MySQL",
     "PostgreSQL",
+    "SQLite",
     "Supabase",
+    "Flutter",
+    "Dart",
     "Tailwind CSS",
     "Mobile App Development",
     "Computer Systems Servicing (CSS NC II)",
@@ -270,8 +274,9 @@ const jsonLdWebsite = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "@id": `${SITE_URL}/#website`,
-  name: "Joshua Arncel Sierra",
+  name: "Joshua Sierra",
   alternateName: [
+    "Joshua Arncel Sierra",
     "Joshua Sierra Portfolio",
     "Joshua Arncel Sierra Portfolio",
   ],
@@ -286,7 +291,7 @@ const jsonLdWebsite = {
     "@id": `${SITE_URL}/#person`,
   },
   copyrightYear: 2026,
-  copyrightNotice: "© 2026 Joshua Arncel Sierra. All rights reserved.",
+  copyrightNotice: "© 2026 Joshua Sierra. All rights reserved.",
 };
 
 const jsonLdSiteNavigation = {
@@ -319,14 +324,6 @@ const jsonLdSiteNavigation = {
   ],
 };
 
-const jsonLdProfilePage = {
-  "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  dateCreated: "2024-01-01T00:00:00+08:00",
-  dateModified: "2026-10-25T16:00:00+08:00",
-  mainEntity: jsonLdPerson,
-};
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -335,7 +332,6 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <meta name="msvalidate.01" content="295A0738FD6B8CEEEBFCE4D9CBE97FFB" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdPerson) }}
@@ -347,10 +343,6 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdSiteNavigation) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdProfilePage) }}
         />
       </head>
       <body
