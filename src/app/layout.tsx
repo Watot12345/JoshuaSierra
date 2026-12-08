@@ -117,6 +117,7 @@ export const metadata: Metadata = {
   },
   verification: {
     google: [
+      "z1fU7q3NGVZvlU5k6xE1cmCsvGiIw4YLNiyD0D11o1U",
       "zkWrmrcmORqtlhYubC-faP_lncLpfISySdGDPWpxTPY",
       "xY0WGmsapSKYUump8-pCkrymzfVzMEcYG3ZZyy_CpLw",
     ],
